@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Gemini Text Adventure",
+  "description": "A dynamic text-based adventure game where the story is generated in real-time by Gemini. Choose a genre and embark on a unique journey shaped by your decisions.",
+  "requestFramePermissions": []
+}
